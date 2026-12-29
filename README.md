@@ -15,7 +15,7 @@ I build practical software across web and desktop projects, from small utilities
 - **[DropRuutu](https://github.com/Teemunl/DropRuutu)** — Go web file server with a browser-based file manager, uploads, downloads, and LAN access.
 - **[Game Picker](https://github.com/Teemunl/game-picker)** — Python desktop app with an animated wheel to pick a game from a collection.
 - **[Portfolio](https://github.com/Teemunl/teemunl.github.io)** — Desktop-inspired portfolio featuring a draggable terminal, CV viewer, and Pong game. [Visit the site](https://teemunl.github.io).
-- **[under20MB]((https://github.com/Teemunl/under20MB))** — Video/file compressor to fit files under the Discords free upload limit.
+- **[under20MB](https://github.com/Teemunl/under20MB)** — Video/file compressor to fit files under the Discords free upload limit.
 ## Languages used in my public projects
 
 <p>
